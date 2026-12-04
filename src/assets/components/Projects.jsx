@@ -105,13 +105,13 @@ const Projects = () => {
   }, [selectedProject]);
 
   return (
-    <section id="projects" className="min-h-screen bg-transparent text-white py-20 md:py-28 relative">
+    <section id="projects" className="min-h-screen bg-transparent text-white py-16 md:py-28 relative">
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="font-sans font-extrabold text-4xl md:text-5xl lg:text-6xl mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] leading-tight tracking-tight drop-shadow-lg text-center"
+          className="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-8 md:mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] leading-tight tracking-tight drop-shadow-lg text-center"
           style={{
             textShadow: "0 0 15px rgba(74, 222, 128, 0.3)"
           }}
@@ -124,15 +124,15 @@ const Projects = () => {
         </motion.h2>
         
         {/* Clean Filter Pills: All / AI / Full Stack */}
-        <div className="flex justify-center mb-14">
-          <div className="inline-flex items-center gap-2 p-1.5 rounded-full bg-black/60 border border-gray-800 backdrop-blur-md shadow-lg">
+        <div className="flex justify-center mb-10 md:mb-14">
+          <div className="inline-flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-full bg-black/60 border border-gray-800 backdrop-blur-md shadow-lg">
             {filterTabs.map((tab) => {
               const isActive = filter === tab;
               return (
                 <button
                   key={tab}
                   onClick={() => setFilter(tab)}
-                  className={`px-5 py-2 rounded-full text-sm md:text-base font-semibold transition-all duration-300 cursor-pointer ${
+                  className={`px-4 sm:px-5 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm md:text-base font-semibold transition-all duration-300 cursor-pointer ${
                     isActive
                       ? "bg-gradient-to-r from-green-500 to-cyan-500 text-black shadow-[0_0_18px_rgba(74,222,128,0.45)]"
                       : "text-gray-300 hover:text-white hover:bg-white/5"
@@ -152,20 +152,20 @@ const Projects = () => {
               key={`${filter}-${project.id}`}
               initial={{ 
                 opacity: 0, 
-                x: (index % 2 === 0) ? -150 : 150
+                y: 28
               }}
               whileInView={{ 
                 opacity: 1, 
-                x: 0 
+                y: 0 
               }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.15 }}
               transition={{ 
                 type: "spring",
                 stiffness: 100,
-                damping: 15,
-                duration: 0.6
+                damping: 16,
+                duration: 0.5
               }}
-              whileHover={{ y: -10 }}
+              whileHover={{ y: -8 }}
               className="h-full flex flex-col"
             >
               <GlareHover
@@ -183,11 +183,11 @@ const Projects = () => {
                   boxShadow: "0 0 25px rgba(74, 222, 128, 0.4)",
                 }}
               >
-                <div className="p-5 md:p-6 flex flex-col h-full">
+                <div className="p-4 sm:p-5 md:p-6 flex flex-col h-full">
                   {/* Project Banner Image */}
                   <div
                     onClick={() => setSelectedProject(project)}
-                    className="mb-4 md:mb-5 rounded-xl overflow-hidden h-44 md:h-52 flex-shrink-0 shadow-lg bg-[#050911] border border-gray-800/80 cursor-pointer"
+                    className="mb-4 md:mb-5 rounded-xl overflow-hidden h-40 sm:h-44 md:h-52 flex-shrink-0 shadow-lg bg-[#050911] border border-gray-800/80 cursor-pointer"
                   >
                     <img 
                       src={project.image} 
@@ -302,14 +302,14 @@ const Projects = () => {
               exit={{ opacity: 0, scale: 0.94, y: 20 }}
               transition={{ duration: 0.2 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-[#090d14] border border-green-500/40 shadow-[0_0_40px_rgba(74,222,128,0.2)] p-6 md:p-8 text-white"
+              className="w-full max-w-3xl max-h-[85vh] overflow-y-auto rounded-2xl bg-[#090d14] border border-green-500/40 shadow-[0_0_40px_rgba(74,222,128,0.2)] p-4 sm:p-6 md:p-8 text-white"
             >
-              <div className="flex items-start justify-between gap-4 mb-5">
+              <div className="flex items-start justify-between gap-3 sm:gap-4 mb-4 sm:mb-5">
                 <div>
                   <span className="inline-block px-3 py-1 text-xs font-bold rounded-full border border-green-500/40 text-green-400 mb-2">
                     {selectedProject.category} · {selectedProject.year}
                   </span>
-                  <h3 className="text-2xl md:text-3xl font-extrabold text-white">
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white">
                     {selectedProject.title}
                   </h3>
                 </div>
@@ -335,7 +335,7 @@ const Projects = () => {
                 <h4 className="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">
                   System Pipeline
                 </h4>
-                <p className="text-sm font-mono text-gray-200 bg-black/60 border border-gray-800 rounded-lg p-3 leading-relaxed">
+                <p className="text-xs sm:text-sm font-mono text-gray-200 bg-black/60 border border-gray-800 rounded-lg p-3 leading-relaxed break-words">
                   {selectedProject.architecture}
                 </p>
               </div>

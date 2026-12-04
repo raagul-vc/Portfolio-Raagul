@@ -62,7 +62,7 @@ const Certifications = () => {
               {/* Solid matte black certification card with sharp edges and darker glow effect */}
               <div className="relative h-full group">
                 <div className="absolute -inset-0.5 bg-green-500 rounded-none blur opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
-                <div className="bg-black border border-gray-800 rounded-none p-6 sm:p-8 h-full flex flex-col relative">
+                <div className="bg-black border border-gray-800 rounded-none p-4 sm:p-6 md:p-8 h-full flex flex-col relative">
                   {/* Full-fit Oracle Certificate Preview */}
                   <div className="mb-6 rounded-md overflow-hidden border border-gray-800 w-full aspect-[1731/1178]">
                     <img
@@ -109,9 +109,9 @@ const Certifications = () => {
                   </div>
                   
                   {/* Date and action link */}
-                  <div className="mt-auto flex justify-between items-center pt-6 sm:pt-8 border-t border-gray-800">
-                    <div className="flex items-center text-gray-500 text-base sm:text-lg">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6 mr-2 sm:mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div className="mt-auto flex flex-wrap justify-between items-center gap-3 pt-5 sm:pt-8 border-t border-gray-800">
+                    <div className="flex items-center text-gray-500 text-sm sm:text-base md:text-lg">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 mr-2 sm:mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                       </svg>
                       <span>
@@ -126,10 +126,10 @@ const Certifications = () => {
                       href={cert.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-green-500 hover:text-green-400 text-base sm:text-lg font-medium flex items-center"
+                      className="text-green-500 hover:text-green-400 text-sm sm:text-base md:text-lg font-medium flex items-center"
                     >
                       View Certificate
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6 ml-2 sm:ml-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 ml-1.5 sm:ml-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                       </svg>
                     </a>

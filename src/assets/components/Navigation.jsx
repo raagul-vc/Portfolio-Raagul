@@ -63,6 +63,13 @@ const Navigation = () => {
   ];
 
  
+  useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileMenuOpen]);
+
   const handleLinkClick = (to) => {
     setMobileMenuOpen(false);
     
@@ -78,39 +85,53 @@ const Navigation = () => {
     <>
       <nav
         ref={navRef}
-        className="fixed top-0 left-0 w-full z-50 bg-transparent py-5"
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+          scrolled
+            ? "bg-black/85 backdrop-blur-md border-b border-gray-800/60 py-3.5"
+            : "bg-transparent py-4 lg:py-5"
+        }`}
       >
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between">
-            {/* Left: Name and Heart Like for mobile */}
-            <div className="flex items-center gap-4">
+            {/* Left: Name and Heart Like for mobile/tablet */}
+            <div className="flex items-center gap-3 sm:gap-4">
               <a
                 href="#home"
                 onClick={(e) => {
                   e.preventDefault();
-                  handleLinkClick("#home"); // Close mobile menu and scroll to home
+                  handleLinkClick("#home");
                 }}
-                className="text-white text-lg font-bold cursor-pointer"
+                className="text-white text-base sm:text-lg font-bold cursor-pointer whitespace-nowrap"
               >
                 Raagul VC
               </a>
-              {/* Heart Like Component for mobile - shown next to name */}
-              <div className="md:hidden">
+              {/* Heart Like Component for mobile/tablet */}
+              <div className="lg:hidden">
                 <HeartLike />
               </div>
             </div>
 
-            {/* Mobile menu button - visible only on small screens */}
-            <button
-              className="md:hidden text-white z-50"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label="Toggle navigation menu"
-            >
-              {mobileMenuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
-            </button>
+            {/* Mobile/tablet controls */}
+            <div className="lg:hidden flex items-center gap-2 z-50">
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new CustomEvent("open-command-palette"))}
+                aria-label="Open quick command menu"
+                className="px-2.5 py-1 rounded-lg border border-gray-700/80 bg-white/5 text-xs font-mono text-gray-300 hover:text-green-400 transition cursor-pointer"
+              >
+                ⌘K
+              </button>
+              <button
+                className="text-white p-1.5"
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                aria-label="Toggle navigation menu"
+              >
+                {mobileMenuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
+              </button>
+            </div>
 
-            {/* Right: Navigation Links and Heart Like Component - hidden on mobile, visible on medium screens and up */}
-            <div className="hidden md:flex items-center gap-8">
+            {/* Right: Desktop Navigation Links - visible on lg (1024px+) */}
+            <div className="hidden lg:flex items-center gap-6 xl:gap-8">
               <GooeyNav items={navLinks} initialActiveIndex={0} activeId={activeId} />
 
               {/* Quick Command Palette Trigger */}
@@ -139,12 +160,12 @@ const Navigation = () => {
               <HeartLike />
             </div>
 
-            {/* Mobile menu - visible only when mobileMenuOpen is true */}
+            {/* Mobile/tablet full-screen menu */}
             {mobileMenuOpen && (
-              <div className="md:hidden fixed inset-0 bg-black bg-opacity-95 z-40 flex flex-col items-center justify-center">
-                <div className="flex flex-col items-center space-y-8">
+              <div className="lg:hidden fixed inset-0 bg-black/95 backdrop-blur-md z-40 flex flex-col items-center justify-center px-6">
+                <div className="flex flex-col items-center space-y-6">
                   {/* Simple vertical navigation for mobile */}
-                  <nav className="flex flex-col items-center space-y-6">
+                  <nav className="flex flex-col items-center space-y-5">
                     {navLinks.map((link) => (
                       <a
                         key={link.id}
@@ -169,15 +190,13 @@ const Navigation = () => {
                     href={`${import.meta.env.BASE_URL}resume.pdf?v=20261203`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-white hover:text-blue-400 transition-colors text-xl"
+                    className="flex items-center gap-2 text-white hover:text-blue-400 transition-colors text-lg border border-white/20 px-5 py-2 rounded-full"
                     download="Raagul_VC_Resume.pdf"
                     onClick={() => setMobileMenuOpen(false)}
                   >
                     <FiDownload className="text-lg" />
                     <span>Resume</span>
                   </a>
-                  
-                  {/* Heart Like Component moved to be near the name */}
                 </div>
               </div>
             )}

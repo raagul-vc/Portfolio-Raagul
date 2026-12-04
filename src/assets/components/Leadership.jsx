@@ -37,20 +37,20 @@ const Leadership = () => {
   ];
 
   const generateLogo = (role) => (
-    <div className={`bg-gradient-to-br ${role.badgeGradient} w-16 h-16 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg border-2 border-white/30 backdrop-blur-sm flex-shrink-0`}>
+    <div className={`bg-gradient-to-br ${role.badgeGradient} w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center text-white font-bold text-base sm:text-xl shadow-lg border-2 border-white/30 backdrop-blur-sm flex-shrink-0`}>
       {role.badgeText}
     </div>
   );
 
   return (
-    <section id="leadership" className="min-h-screen bg-transparent text-white py-20 md:py-28 relative">
+    <section id="leadership" className="min-h-screen bg-transparent text-white py-16 md:py-28 relative">
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.2 }}
           transition={{ duration: 0.6 }}
-          className="font-sans font-extrabold text-3xl md:text-4xl lg:text-5xl mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] leading-tight tracking-tight drop-shadow-lg text-center"
+          className="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] leading-tight tracking-tight drop-shadow-lg text-center"
           style={{
             textShadow: "0 0 15px rgba(74, 222, 128, 0.3)"
           }}
@@ -69,10 +69,10 @@ const Leadership = () => {
               className="w-full lg:w-5/12 group"
             >
               <PixelCard variant="blue" className="border border-green-500/60 rounded-2xl backdrop-blur-md shadow-lg hover:shadow-green-500/40 transition-all duration-300 h-full group-hover:shadow-xl group-hover:shadow-green-500/30">
-                <div className="p-5 md:p-6 flex flex-col h-full relative z-10">
+                <div className="p-4 sm:p-5 md:p-6 flex flex-col h-full relative z-10">
                   <div className="flex items-start mb-4">
                     {generateLogo(role)}
-                    <div className="ml-4 flex-grow">
+                    <div className="ml-3 sm:ml-4 flex-grow min-w-0">
                       <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-2">
                         <div>
                           <h3 className="text-xl md:text-2xl font-sans font-extrabold mb-0.5 text-white tracking-tight transition-all duration-300 hover:text-green-400 hover:drop-shadow-[0_0_8px_rgba(74,222,128,0.4)]">

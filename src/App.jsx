@@ -24,7 +24,7 @@ function App() {
   }, []);
 
   return (
-    <div className="app relative min-h-screen overflow-hidden bg-black">
+    <div className="app relative min-h-screen overflow-x-hidden bg-black">
       <div className="fixed inset-0 w-full h-full">
         <Particles
           particleCount={200}

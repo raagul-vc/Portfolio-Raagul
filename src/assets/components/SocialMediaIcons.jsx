@@ -41,7 +41,7 @@ const SocialMediaIcons = ({ className = "", showInstagram = true }) => {
     : allIcons.filter((icon) => icon.name !== 'Instagram');
 
   return (
-    <div className={`flex gap-4 ${className}`}>
+    <div className={`flex flex-wrap gap-3 sm:gap-4 ${className}`}>
       {icons.map(({ name, icon, bgColor, url }) => (
         <a
           key={name}

@@ -73,7 +73,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="min-h-screen bg-transparent text-white py-20 md:py-28 relative"
+      className="min-h-screen bg-transparent text-white py-16 md:py-28 relative"
     >
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
 
@@ -82,7 +82,7 @@ const Contact = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="font-extrabold text-4xl md:text-5xl lg:text-6xl mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] text-center"
+          className="font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-10 md:mb-14 text-transparent bg-clip-text bg-gradient-to-r from-[#4ade80] via-[#22d3ee] to-[#4ade80] text-center"
         >
           <ShinyText 
             text="Contact Me" 
@@ -100,8 +100,8 @@ const Contact = () => {
             transition={{ duration: 0.5 }}
             className="flex-1 lg:w-1/2"
           >
-            <div className="bg-transparent border border-green-500/60 rounded-2xl backdrop-blur-md shadow-lg h-full p-6 md:p-8">
-              <h3 className="text-2xl md:text-3xl font-bold mb-6 text-white">
+            <div className="bg-transparent border border-green-500/60 rounded-2xl backdrop-blur-md shadow-lg h-full p-5 sm:p-6 md:p-8">
+              <h3 className="text-xl sm:text-2xl md:text-3xl font-bold mb-6 text-white">
                 <ShinyText 
                   text="Get in Touch" 
                   className="inline"
@@ -131,10 +131,10 @@ const Contact = () => {
                         speed={4}
                       />
                     </h4>
-                    <div className="flex flex-wrap items-center gap-3 mt-0.5">
+                    <div className="flex flex-wrap items-center gap-2 sm:gap-3 mt-0.5">
                       <a
                         href={`mailto:${EMAIL}`}
-                        className="text-gray-300 hover:text-green-400 transition"
+                        className="text-sm sm:text-base text-gray-300 hover:text-green-400 transition break-all"
                       >
                         <ShinyText 
                           text={EMAIL} 
@@ -226,8 +226,8 @@ const Contact = () => {
             transition={{ duration: 0.5 }}
             className="flex-1 lg:w-1/2"
           >
-            <div className="bg-transparent border border-green-500/60 rounded-2xl backdrop-blur-md shadow-lg h-full p-6 md:p-8">
-              <h3 className="text-2xl md:text-3xl font-bold mb-6 text-center">
+            <div className="bg-transparent border border-green-500/60 rounded-2xl backdrop-blur-md shadow-lg h-full p-5 sm:p-6 md:p-8">
+              <h3 className="text-xl sm:text-2xl md:text-3xl font-bold mb-6 text-center">
                 <ShinyText 
                   text="Send a Message" 
                   className="inline"
