@@ -9,7 +9,7 @@ const Home = () => (
       <p className="text-sm sm:text-base md:text-lg italic text-gray-300 tracking-wide text-center sm:whitespace-nowrap">
         &ldquo;Arise, awake, and stop not till the goal is reached.&rdquo;
       </p>
-      <footer className="text-xs sm:text-sm font-semibold text-green-400 mt-2.5 text-right">
+      <footer className="text-xs sm:text-sm font-semibold text-green-400 mt-2.5 text-center sm:text-right">
         &mdash; Swami Vivekananda
       </footer>
     </blockquote>

@@ -183,16 +183,16 @@ const Projects = () => {
                   boxShadow: "0 0 25px rgba(74, 222, 128, 0.4)",
                 }}
               >
-                <div className="p-4 sm:p-5 md:p-6 flex flex-col h-full">
+                <div className="p-4 sm:p-5 md:p-6 flex flex-col h-full w-full min-w-0">
                   {/* Project Banner Image */}
                   <div
                     onClick={() => setSelectedProject(project)}
-                    className="mb-4 md:mb-5 rounded-xl overflow-hidden h-40 sm:h-44 md:h-52 flex-shrink-0 shadow-lg bg-[#050911] border border-gray-800/80 cursor-pointer"
+                    className="mb-4 md:mb-5 rounded-xl overflow-hidden w-full aspect-[1200/560] flex-shrink-0 shadow-lg bg-[#050911] border border-gray-800/80 cursor-pointer"
                   >
                     <img 
                       src={project.image} 
                       alt={project.title}
-                      className="w-full h-full object-contain transition-transform duration-500 hover:scale-105"
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                       onError={(e) => {
                         e.target.onerror = null;
                         e.target.src = makeFallbackBanner(project.title);

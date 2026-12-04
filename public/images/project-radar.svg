@@ -1,94 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="AI Tech Radar — Live Hugging Face Dashboard">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="AI Tech Radar — Automated AI Intelligence &amp; Live Hugging Face Space">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgRad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050911"/>
-      <stop offset="55%" stop-color="#0b1526"/>
+      <stop offset="50%" stop-color="#0b1526"/>
       <stop offset="100%" stop-color="#07121e"/>
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#34d399" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.6"/>
-    </linearGradient>
-    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
-      <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.5"/>
-    </pattern>
-    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+    <radialGradient id="glowRad" cx="50%" cy="40%" r="55%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="70%" stop-color="#34d399" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#050911" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="titleRad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="pcbRad" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .sans { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+      .t-base { fill: none; stroke: #173247; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .sig-cy { fill: none; stroke: #38bdf8; stroke-width: 2.3; stroke-linecap: round; stroke-dasharray: 22 200; animation: f1 3.2s linear infinite; filter: url(#glow); }
+      .sig-em { fill: none; stroke: #34d399; stroke-width: 2.3; stroke-linecap: round; stroke-dasharray: 22 200; animation: f2 3.8s linear infinite; filter: url(#glow); }
+      .sig-vi { fill: none; stroke: #a78bfa; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 20 200; animation: f1 4.1s linear infinite; filter: url(#glow); }
       .pulse { animation: pulse 2s ease-in-out infinite; }
-      .sweep { transform-origin: 995px 170px; animation: spin 7s linear infinite; }
-      .flow { stroke-dasharray: 28 200; animation: dash 3.5s linear infinite; }
-      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      .sweep { transform-origin: 590px 362px; animation: spin 7s linear infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: Inter, system-ui, -apple-system, sans-serif; }
+      @keyframes f1 { from { stroke-dashoffset: 222; } to { stroke-dashoffset: 0; } }
+      @keyframes f2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 222; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
       @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes dash { from { stroke-dashoffset: 228; } to { stroke-dashoffset: 0; } }
     </style>
   </defs>
 
-  <!-- Outer Card -->
-  <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="2"/>
-  <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="560" rx="18" fill="url(#bgRad)"/>
+  <rect width="1200" height="560" rx="18" fill="url(#pcbRad)"/>
+  <ellipse cx="600" cy="240" rx="480" ry="240" fill="url(#glowRad)"/>
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
 
-  <!-- Decorative circuit signal line -->
-  <path d="M 40 314 H 420 L 438 300 H 780 L 798 314 H 1160" fill="none" stroke="#163044" stroke-width="1.5"/>
-  <path class="flow" d="M 40 314 H 420 L 438 300 H 780 L 798 314 H 1160" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Top Bar -->
+  <rect x="28" y="22" width="1144" height="44" rx="10" fill="#09131f" fill-opacity="0.9" stroke="#1e3a4c"/>
+  <circle cx="52" cy="44" r="5" fill="#34d399" class="pulse"/>
+  <text x="68" y="48" fill="#94a3b8" class="mono" font-size="12" font-weight="700" letter-spacing="1.2">LIVE ON HUGGING FACE SPACES · AUTOMATED DAILY AI RADAR</text>
+  <rect x="920" y="32" width="235" height="24" rx="6" fill="#0f293a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="1037" y="48" text-anchor="middle" fill="#38bdf8" class="mono" font-size="11" font-weight="700">GEMINI · POSTGRES · ACTIONS</text>
 
-  <!-- Status Badge -->
-  <rect x="44" y="34" width="256" height="30" rx="15" fill="#0d2520" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
-  <circle class="pulse" cx="63" cy="49" r="5" fill="#34d399"/>
-  <text x="78" y="53" class="mono" font-size="12" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">LIVE ON HUGGING FACE SPACES</text>
+  <!-- Title -->
+  <text x="600" y="120" text-anchor="middle" fill="url(#titleRad)" class="sans" font-size="48" font-weight="900" letter-spacing="2">AI TECH RADAR</text>
+  <text x="600" y="150" text-anchor="middle" fill="#cbd5e1" class="sans" font-size="15.5" font-weight="500">ArXiv Research Papers · GitHub 30d Star Velocity · Hugging Face Models · Hacker News</text>
 
-  <!-- Title & Description -->
-  <text x="44" y="114" class="sans" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.6">AI Tech Radar</text>
-  <text x="44" y="148" class="sans" font-size="16.5" fill="#94a3b8">Real-time AI ecosystem monitor tracking arXiv papers, 30-day GitHub star</text>
-  <text x="44" y="172" class="sans" font-size="16.5" fill="#94a3b8">velocity, trending open-weight Hugging Face models &amp; industry discussions.</text>
+  <!-- Circuit Bus -->
+  <path class="t-base" d="M 600 164 V 190 H 210 V 214"/>
+  <path class="t-base" d="M 600 164 V 214"/>
+  <path class="t-base" d="M 600 164 V 190 H 990 V 214"/>
+  <path class="sig-cy" d="M 600 164 V 190 H 210 V 214"/>
+  <path class="sig-em" d="M 600 164 V 214"/>
+  <path class="sig-vi" d="M 600 164 V 190 H 990 V 214"/>
 
-  <!-- 4 Telemetry Feature Pills -->
-  <rect x="44" y="198" width="170" height="36" rx="8" fill="#0f1d32" stroke="#1e3a5f"/>
-  <text x="58" y="220" class="mono" font-size="12.5" font-weight="700" fill="#7dd3fc">arXiv Daily Papers</text>
+  <!-- MODULE 1: Live Source Ingestion -->
+  <g transform="translate(36, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="136" height="22" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="84" y="31" text-anchor="middle" fill="#38bdf8" class="mono" font-size="10.5" font-weight="700">01 · INGESTION</text>
+    <circle cx="326" cy="27" r="4.5" fill="#38bdf8" class="pulse"/>
 
-  <rect x="224" y="198" width="176" height="36" rx="8" fill="#0f1d32" stroke="#1e3a5f"/>
-  <text x="238" y="220" class="mono" font-size="12.5" font-weight="700" fill="#fbbf24">GitHub 30d Velocity</text>
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18.5" font-weight="800">4 Live Ecosystem Feeds</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="12">Scheduled GitHub Actions collectors</text>
 
-  <rect x="410" y="198" width="170" height="36" rx="8" fill="#0f1d32" stroke="#1e3a5f"/>
-  <text x="424" y="220" class="mono" font-size="12.5" font-weight="700" fill="#a78bfa">HF Trending Models</text>
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <rect x="30" y="112" width="140" height="42" rx="6" fill="#0f1d32" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="100" y="137" text-anchor="middle" fill="#7dd3fc" class="mono" font-size="11.5" font-weight="700">arXiv RSS</text>
 
-  <rect x="590" y="198" width="148" height="36" rx="8" fill="#0f1d32" stroke="#1e3a5f"/>
-  <text x="606" y="220" class="mono" font-size="12.5" font-weight="700" fill="#34d399">Live AI News</text>
+    <rect x="182" y="112" width="140" height="42" rx="6" fill="#1e1b10" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="252" y="137" text-anchor="middle" fill="#fde68a" class="mono" font-size="11.5" font-weight="700">GitHub 30d</text>
 
-  <!-- CTA Button -->
-  <rect x="44" y="252" width="248" height="42" rx="10" fill="url(#ctaGrad)"/>
-  <text x="168" y="278" class="sans" font-size="15" font-weight="800" fill="#04101a" text-anchor="middle">OPEN LIVE DASHBOARD ↗</text>
+    <rect x="30" y="164" width="140" height="42" rx="6" fill="#1a132b" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="100" y="189" text-anchor="middle" fill="#c4b5fd" class="mono" font-size="11.5" font-weight="700">HF Models</text>
 
-  <text x="312" y="278" class="mono" font-size="12.5" fill="#64748b">raagul-vc/ai-tech-radar · 4/4 live feeds</text>
+    <rect x="182" y="164" width="140" height="42" rx="6" fill="#0d2520" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="252" y="189" text-anchor="middle" fill="#6ee7b7" class="mono" font-size="11.5" font-weight="700">Hacker News</text>
 
-  <!-- Right Radar Graphic -->
-  <circle cx="995" cy="170" r="126" fill="url(#radarGlow)"/>
-  <circle cx="995" cy="170" r="108" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
-  <circle cx="995" cy="170" r="74" fill="none" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="5 5"/>
-  <circle cx="995" cy="170" r="40" fill="none" stroke="#1e3a5f" stroke-width="1.2"/>
-  <line x1="875" y1="170" x2="1115" y2="170" stroke="#163044" stroke-width="1.2"/>
-  <line x1="995" y1="50" x2="995" y2="290" stroke="#163044" stroke-width="1.2"/>
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">ORCHESTRATION</text>
+    <text x="30" y="266" fill="#38bdf8" class="mono" font-size="12.5" font-weight="800">GitHub Actions</text>
 
-  <!-- Animated Sweep Beam -->
-  <g class="sweep">
-    <path d="M 995 170 L 995 62 A 108 108 0 0 1 1088 116 Z" fill="#38bdf8" fill-opacity="0.16"/>
-    <line x1="995" y1="170" x2="995" y2="62" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">FEED COVERAGE</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="12.5" font-weight="800">4 / 4 Live APIs</text>
   </g>
 
-  <!-- Radar Blips -->
-  <circle class="pulse" cx="946" cy="124" r="5" fill="#34d399"/>
-  <circle class="pulse" cx="1046" cy="138" r="4.5" fill="#fbbf24"/>
-  <circle class="pulse" cx="1028" cy="222" r="5" fill="#a78bfa"/>
-  <circle cx="995" cy="170" r="5.5" fill="#38bdf8"/>
+  <!-- MODULE 2: Radar Sweep & Gemini Summarizer -->
+  <g transform="translate(424, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="144" height="22" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="88" y="31" text-anchor="middle" fill="#34d399" class="mono" font-size="10.5" font-weight="700">02 · INTELLIGENCE</text>
+    <circle cx="326" cy="27" r="4.5" fill="#34d399" class="pulse"/>
+
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18.5" font-weight="800">Gemini &amp; Radar Sweep</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="12">AI summarization &amp; velocity scoring</text>
+
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <circle cx="166" cy="148" r="46" fill="none" stroke="#1e3a5f" stroke-width="1.3"/>
+    <circle cx="166" cy="148" r="30" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="166" cy="148" r="14" fill="none" stroke="#1e3a5f" stroke-width="1"/>
+    <g style="transform-origin: 166px 148px; animation: spin 7s linear infinite;">
+      <path d="M 166 148 L 166 102 A 46 46 0 0 1 206 125 Z" fill="#38bdf8" fill-opacity="0.22"/>
+      <line x1="166" y1="148" x2="166" y2="102" stroke="#38bdf8" stroke-width="2"/>
+    </g>
+    <circle cx="144" cy="130" r="3.5" fill="#34d399" class="pulse"/>
+    <circle cx="192" cy="142" r="3.5" fill="#fbbf24" class="pulse"/>
+    <circle cx="180" cy="176" r="3.5" fill="#a78bfa" class="pulse"/>
+    <circle cx="166" cy="148" r="4" fill="#38bdf8"/>
+    <text x="176" y="209" text-anchor="middle" fill="#6ee7b7" class="mono" font-size="10">Gemini API Summarizer · PostgreSQL</text>
+
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">LLM ENGINE</text>
+    <text x="30" y="266" fill="#34d399" class="mono" font-size="12.5" font-weight="800">Gemini API</text>
+
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">PERSISTENCE</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="12.5" font-weight="800">PostgreSQL DB</text>
+  </g>
+
+  <!-- MODULE 3: Live Distribution -->
+  <g transform="translate(812, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="144" height="22" rx="6" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="88" y="31" text-anchor="middle" fill="#a78bfa" class="mono" font-size="10.5" font-weight="700">03 · DELIVERY</text>
+    <circle cx="326" cy="27" r="4.5" fill="#a78bfa" class="pulse"/>
+
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18.5" font-weight="800">Space &amp; Telegram Bot</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="12">Interactive radar UI &amp; instant alerts</text>
+
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <rect x="30" y="114" width="292" height="24" rx="4" fill="#0d2520" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="42" y="130" fill="#6ee7b7" class="mono" font-size="10.5">HF SPACE · spaces/raagul-vc/ai-tech-radar</text>
+
+    <rect x="30" y="146" width="292" height="24" rx="4" fill="#0f1d32" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="42" y="162" fill="#7dd3fc" class="mono" font-size="10.5">TELEGRAM · Automated Daily Digest Bot</text>
+
+    <rect x="30" y="178" width="292" height="24" rx="4" fill="#1a132b" stroke="#a78bfa" stroke-opacity="0.35"/>
+    <text x="42" y="194" fill="#c4b5fd" class="mono" font-size="10.5">FILTER   · Papers, Repos &amp; Models</text>
+
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">HOSTING</text>
+    <text x="30" y="266" fill="#a78bfa" class="mono" font-size="12.5" font-weight="800">HF Spaces</text>
+
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">ALERTS</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="12.5" font-weight="800">Telegram Bot</text>
+  </g>
+
+  <text x="600" y="538" text-anchor="middle" fill="#64748b" class="mono" font-size="11" letter-spacing="1.2">PYTHON · GEMINI API · POSTGRESQL · GITHUB ACTIONS · TELEGRAM BOT · HUGGING FACE SPACES</text>
 </svg>
