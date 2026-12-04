@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Fitness Tracker — Full-Stack MERN Analytics Dashboard">
+  <defs>
+    <linearGradient id="bgFit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050911"/>
+      <stop offset="55%" stop-color="#081523"/>
+      <stop offset="100%" stop-color="#06121a"/>
+    </linearGradient>
+    <linearGradient id="fitTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="fitGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: Inter, system-ui, -apple-system, sans-serif; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .sig { fill: none; stroke: #34d399; stroke-width: 2.3; stroke-dasharray: 24 200; animation: f1 3.4s linear infinite; }
+      @keyframes f1 { from { stroke-dashoffset: 224; } to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="560" rx="18" fill="url(#bgFit)"/>
+  <rect width="1200" height="560" rx="18" fill="url(#fitGrid)"/>
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="32" y="24" width="1136" height="44" rx="10" fill="#09131f" stroke="#1e3a4c"/>
+  <circle cx="56" cy="46" r="5" fill="#60a5fa" class="pulse"/>
+  <text x="72" y="50" fill="#94a3b8" class="mono" font-size="12" font-weight="700" letter-spacing="1.2">FULL-STACK MERN APPLICATION · SECURE AUTH &amp; ACTIVITY ANALYTICS</text>
+  <rect x="935" y="34" width="215" height="24" rx="6" fill="#0f293a" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="1042" y="50" text-anchor="middle" fill="#60a5fa" class="mono" font-size="11" font-weight="700">REACT · NODE · EXPRESS · MONGO</text>
+
+  <!-- Title -->
+  <text x="600" y="124" text-anchor="middle" fill="url(#fitTitle)" class="sans" font-size="48" font-weight="900" letter-spacing="2">FITNESS TRACKER</text>
+  <text x="600" y="156" text-anchor="middle" fill="#cbd5e1" class="sans" font-size="16" font-weight="500">Workout Logging · BMI Calculator · Daily Calorie Monitoring · Secure Authentication</text>
+
+  <!-- Circuit Lines -->
+  <path d="M 600 170 V 196 H 215 V 222 M 600 170 V 222 M 600 170 V 196 H 985 V 222" fill="none" stroke="#173247" stroke-width="2"/>
+  <path class="sig" d="M 600 170 V 196 H 215 V 222"/>
+
+  <!-- Card 1: Workout Tracker -->
+  <g transform="translate(40, 222)">
+    <rect width="346" height="284" rx="14" fill="#08111c" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.4"/>
+    <text x="20" y="38" fill="#60a5fa" class="mono" font-size="11" font-weight="700">MODULE 01 · WORKOUTS</text>
+    <text x="20" y="68" fill="#f8fafc" class="sans" font-size="19" font-weight="800">Activity &amp; Routine Log</text>
+    <rect x="20" y="92" width="306" height="128" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <rect x="36" y="170" width="32" height="36" rx="4" fill="#3b82f6" fill-opacity="0.6"/>
+    <rect x="82" y="148" width="32" height="58" rx="4" fill="#3b82f6" fill-opacity="0.8"/>
+    <rect x="128" y="128" width="32" height="78" rx="4" fill="#34d399"/>
+    <rect x="174" y="140" width="32" height="66" rx="4" fill="#3b82f6" fill-opacity="0.8"/>
+    <rect x="220" y="116" width="32" height="90" rx="4" fill="#22d3ee"/>
+    <rect x="266" y="136" width="32" height="70" rx="4" fill="#34d399" fill-opacity="0.85"/>
+    <text x="20" y="254" fill="#94a3b8" class="mono" font-size="12">Sets · Reps · Duration · Streaks</text>
+  </g>
+
+  <!-- Card 2: BMI & Calorie Ring -->
+  <g transform="translate(427, 222)">
+    <rect width="346" height="284" rx="14" fill="#08111c" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.4"/>
+    <text x="20" y="38" fill="#34d399" class="mono" font-size="11" font-weight="700">MODULE 02 · METRICS</text>
+    <text x="20" y="68" fill="#f8fafc" class="sans" font-size="19" font-weight="800">BMI &amp; Calorie Monitor</text>
+    <rect x="20" y="92" width="306" height="128" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <circle cx="110" cy="156" r="44" fill="none" stroke="#1e293b" stroke-width="10"/>
+    <circle cx="110" cy="156" r="44" fill="none" stroke="#34d399" stroke-width="10" stroke-dasharray="210 276" stroke-linecap="round" transform="rotate(-90 110 156)"/>
+    <text x="110" y="160" text-anchor="middle" fill="#f8fafc" class="mono" font-size="13" font-weight="800">KCAL</text>
+    <rect x="184" y="118" width="122" height="32" rx="6" fill="#0d2520" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="245" y="138" text-anchor="middle" fill="#6ee7b7" class="mono" font-size="11.5" font-weight="700">BMI CALCULATOR</text>
+    <rect x="184" y="162" width="122" height="32" rx="6" fill="#0f1d32" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="245" y="182" text-anchor="middle" fill="#7dd3fc" class="mono" font-size="11.5" font-weight="700">DAILY TARGETS</text>
+    <text x="20" y="254" fill="#94a3b8" class="mono" font-size="12">Real-time Intake vs Burn</text>
+  </g>
+
+  <!-- Card 3: MERN Auth & API -->
+  <g transform="translate(814, 222)">
+    <rect width="346" height="284" rx="14" fill="#08111c" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.4"/>
+    <text x="20" y="38" fill="#22d3ee" class="mono" font-size="11" font-weight="700">MODULE 03 · BACKEND</text>
+    <text x="20" y="68" fill="#f8fafc" class="sans" font-size="19" font-weight="800">Secure REST Platform</text>
+    <rect x="20" y="92" width="306" height="128" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <rect x="38" y="114" width="270" height="24" rx="5" fill="#0f293a" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="52" y="130" fill="#7dd3fc" class="mono" font-size="11">POST /api/auth/login  ·  Secure Auth</text>
+    <rect x="38" y="146" width="270" height="24" rx="5" fill="#0d2520" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="52" y="162" fill="#6ee7b7" class="mono" font-size="11">GET  /api/workouts    ·  MongoDB</text>
+    <rect x="38" y="178" width="270" height="24" rx="5" fill="#171e30" stroke="#60a5fa" stroke-opacity="0.4"/>
+    <text x="52" y="194" fill="#93c5fd" class="mono" font-size="11">POST /api/bmi-calories · Express</text>
+    <text x="20" y="254" fill="#94a3b8" class="mono" font-size="12">Responsive Full-Stack Web UI</text>
+  </g>
+</svg>

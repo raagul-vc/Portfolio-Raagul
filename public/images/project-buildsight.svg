@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="BuildSight AI — Cyber-Physical Construction Intelligence Dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050911"/>
+      <stop offset="50%" stop-color="#081421"/>
+      <stop offset="100%" stop-color="#06121a"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050911" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="quantileBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.28"/>
+    </linearGradient>
+    <pattern id="pcbGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .t-base { fill: none; stroke: #173247; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .sig-em { fill: none; stroke: #34d399; stroke-width: 2.3; stroke-linecap: round; stroke-dasharray: 22 200; animation: f1 3.2s linear infinite; filter: url(#glow); }
+      .sig-cy { fill: none; stroke: #38bdf8; stroke-width: 2.3; stroke-linecap: round; stroke-dasharray: 22 200; animation: f2 3.8s linear infinite; filter: url(#glow); }
+      .sig-am { fill: none; stroke: #fbbf24; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 20 200; animation: f1 4.1s linear infinite; filter: url(#glow); }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: Inter, system-ui, -apple-system, sans-serif; }
+      @keyframes f1 { from { stroke-dashoffset: 222; } to { stroke-dashoffset: 0; } }
+      @keyframes f2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 222; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="18" fill="url(#pcbGrid)"/>
+  <ellipse cx="600" cy="240" rx="480" ry="240" fill="url(#coreGlow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="28" y="22" width="1144" height="44" rx="10" fill="#09131f" fill-opacity="0.9" stroke="#1e3a4c" stroke-width="1"/>
+  <circle cx="52" cy="44" r="5" fill="#34d399" class="pulse"/>
+  <text x="68" y="48" fill="#94a3b8" class="mono" font-size="12" font-weight="700" letter-spacing="1.2">CIVILSIGHT AI · CYBER-PHYSICAL PIPELINE · 25.2 FPS (1080p CPU)</text>
+  <rect x="920" y="32" width="236" height="24" rx="6" fill="#0f293a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="1038" y="48" text-anchor="middle" fill="#38bdf8" class="mono" font-size="11" font-weight="700">FASTAPI · REACT 18 · MONGODB</text>
+
+  <!-- Center Hero Title -->
+  <text x="600" y="120" text-anchor="middle" fill="url(#titleGrad)" class="sans" font-size="48" font-weight="900" letter-spacing="3">BUILDSIGHT AI</text>
+  <text x="600" y="150" text-anchor="middle" fill="#cbd5e1" class="sans" font-size="15" font-weight="500" letter-spacing="0.3">Real-Time Worker Safety Analytics · Nine-Stage Progress Monitoring · Quantile Schedule Delay Forecasting</text>
+
+  <!-- Circuit Bus Lines -->
+  <path class="t-base" d="M 600 164 V 190 H 210 V 214"/>
+  <path class="t-base" d="M 600 164 V 214"/>
+  <path class="t-base" d="M 600 164 V 190 H 990 V 214"/>
+  <path class="sig-em" d="M 600 164 V 190 H 210 V 214"/>
+  <path class="sig-cy" d="M 600 164 V 214"/>
+  <path class="sig-am" d="M 600 164 V 190 H 990 V 214"/>
+
+  <!-- MODULE 1: Worker Safety Analytics & Biometric Re-ID -->
+  <g transform="translate(36, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="132" height="22" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="82" y="31" text-anchor="middle" fill="#34d399" class="mono" font-size="10.5" font-weight="700">MODULE 01 · SAFETY</text>
+    <circle cx="326" cy="27" r="4.5" fill="#34d399" class="pulse"/>
+
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18" font-weight="800">Worker Safety &amp; Re-ID</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="11.5">YOLO11-Nano · ByteTrack · YuNet + SFace 128D</text>
+
+    <!-- Mock Camera Bounding Box Frame -->
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <rect x="38" y="122" width="80" height="78" rx="4" fill="none" stroke="#34d399" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <rect x="38" y="108" width="80" height="14" rx="2" fill="#34d399"/>
+    <text x="78" y="118" text-anchor="middle" fill="#04110b" class="mono" font-size="8.5" font-weight="800">HELMET + VEST</text>
+
+    <rect x="136" y="126" width="82" height="74" rx="4" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+    <rect x="136" y="112" width="82" height="14" rx="2" fill="#38bdf8"/>
+    <text x="177" y="122" text-anchor="middle" fill="#04111a" class="mono" font-size="8.5" font-weight="800">SFACE RE-ID</text>
+
+    <rect x="236" y="130" width="78" height="70" rx="4" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+    <rect x="236" y="116" width="78" height="14" rx="2" fill="#fbbf24"/>
+    <text x="275" y="126" text-anchor="middle" fill="#181002" class="mono" font-size="8.5" font-weight="800">ZONE ALERT</text>
+
+    <!-- Verified Benchmark Footer Chips -->
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">COMPLIANCE ACC</text>
+    <text x="30" y="266" fill="#34d399" class="mono" font-size="13" font-weight="800">98.4% · mAP 0.975</text>
+
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">ALERT NOISE DROP</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="13" font-weight="800">-97.8% Duplicates</text>
+  </g>
+
+  <!-- MODULE 2: Nine-Stage Monotonic Progress Analytics -->
+  <g transform="translate(424, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="144" height="22" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="88" y="31" text-anchor="middle" fill="#38bdf8" class="mono" font-size="10.5" font-weight="700">MODULE 02 · PROGRESS</text>
+    <circle cx="326" cy="27" r="4.5" fill="#38bdf8" class="pulse"/>
+
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18" font-weight="800">9-Stage HMM Progress</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="11.5">EfficientNet-B0 · MC-Dropout · Viterbi Decoder</text>
+
+    <!-- 9-Stage Grid Matrix -->
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <g class="mono" font-size="9.5" font-weight="700">
+      <rect x="30" y="114" width="90" height="24" rx="5" fill="#10b981" fill-opacity="0.22" stroke="#10b981"/><text x="75" y="130" text-anchor="middle" fill="#6ee7b7">S1 Site (5%)</text>
+      <rect x="131" y="114" width="90" height="24" rx="5" fill="#10b981" fill-opacity="0.22" stroke="#10b981"/><text x="176" y="130" text-anchor="middle" fill="#6ee7b7">S2 Excav (8%)</text>
+      <rect x="232" y="114" width="90" height="24" rx="5" fill="#10b981" fill-opacity="0.22" stroke="#10b981"/><text x="277" y="130" text-anchor="middle" fill="#6ee7b7">S3 Found (12%)</text>
+
+      <rect x="30" y="147" width="90" height="24" rx="5" fill="#10b981" fill-opacity="0.22" stroke="#10b981"/><text x="75" y="163" text-anchor="middle" fill="#6ee7b7">S4 Struct (25%)</text>
+      <rect x="131" y="147" width="90" height="24" rx="5" fill="#38bdf8" fill-opacity="0.28" stroke="#38bdf8"/><text x="176" y="163" text-anchor="middle" fill="#7dd3fc">S5 Brick ●</text>
+      <rect x="232" y="147" width="90" height="24" rx="5" fill="#1e293b" stroke="#334155"/><text x="277" y="163" text-anchor="middle" fill="#94a3b8">S6 Roof (10%)</text>
+
+      <rect x="30" y="180" width="90" height="24" rx="5" fill="#1e293b" stroke="#334155"/><text x="75" y="196" text-anchor="middle" fill="#94a3b8">S7 Plast (10%)</text>
+      <rect x="131" y="180" width="90" height="24" rx="5" fill="#1e293b" stroke="#334155"/><text x="176" y="196" text-anchor="middle" fill="#94a3b8">S8 MEP (8%)</text>
+      <rect x="232" y="180" width="90" height="24" rx="5" fill="#1e293b" stroke="#334155"/><text x="277" y="196" text-anchor="middle" fill="#94a3b8">S9 Finish (7%)</text>
+    </g>
+
+    <!-- Verified Benchmark Footer Chips -->
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">STAGE TEST ACC</text>
+    <text x="30" y="266" fill="#38bdf8" class="mono" font-size="13" font-weight="800">88.9% · κ = 0.88</text>
+
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">STAGE FLICKER</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="13" font-weight="800">0.0% Monotonic</text>
+  </g>
+
+  <!-- MODULE 3: Quantile Schedule Delay & GraphRAG -->
+  <g transform="translate(812, 214)">
+    <rect width="352" height="296" rx="14" fill="#08111c" fill-opacity="0.95" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="16" y="16" width="148" height="22" rx="6" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="90" y="31" text-anchor="middle" fill="#fbbf24" class="mono" font-size="10.5" font-weight="700">MODULE 03 · FORECAST</text>
+    <circle cx="326" cy="27" r="4.5" fill="#fbbf24" class="pulse"/>
+
+    <text x="18" y="64" fill="#f8fafc" class="sans" font-size="18" font-weight="800">Delay &amp; OSHA GraphRAG</text>
+    <text x="18" y="84" fill="#94a3b8" class="sans" font-size="11.5">Dual-Head GBDT · LSTM · SHAP · NetworkX</text>
+
+    <!-- Quantile Fan Chart -->
+    <rect x="18" y="100" width="316" height="118" rx="8" fill="#050b13" stroke="#1e293b"/>
+    <line x1="34" y1="130" x2="318" y2="130" stroke="#1e293b" stroke-dasharray="3 3"/>
+    <line x1="34" y1="160" x2="318" y2="160" stroke="#1e293b" stroke-dasharray="3 3"/>
+    <line x1="34" y1="190" x2="318" y2="190" stroke="#1e293b" stroke-dasharray="3 3"/>
+    <polygon points="38,195 110,180 185,152 260,122 314,110 314,192 260,185 185,176 110,188 38,195" fill="url(#quantileBand)"/>
+    <polyline points="38,195 110,180 185,152 260,122 314,110" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 3"/>
+    <polyline points="38,195 110,184 185,164 260,152 314,146" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <polyline points="38,195 110,188 185,176 260,185 314,192" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <text x="275" y="114" fill="#fbbf24" class="mono" font-size="9.5" font-weight="700">P90</text>
+    <text x="275" y="148" fill="#38bdf8" class="mono" font-size="9.5" font-weight="700">P50</text>
+    <text x="275" y="186" fill="#34d399" class="mono" font-size="9.5" font-weight="700">P10</text>
+
+    <!-- Verified Benchmark Footer Chips -->
+    <rect x="18" y="232" width="150" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="30" y="250" fill="#64748b" class="mono" font-size="10">DELAY MAE · R²</text>
+    <text x="30" y="266" fill="#fbbf24" class="mono" font-size="13" font-weight="800">0.77d · R² 0.9182</text>
+
+    <rect x="182" y="232" width="152" height="44" rx="8" fill="#0d1b2a" stroke="#1e3a4c"/>
+    <text x="194" y="250" fill="#64748b" class="mono" font-size="10">P10-P90 · RAG HALLUC</text>
+    <text x="194" y="266" fill="#e2e8f0" class="mono" font-size="13" font-weight="800">94.4% · 0.0%</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <text x="600" y="538" text-anchor="middle" fill="#64748b" class="mono" font-size="11" letter-spacing="1.1">YOLO11-NANO · EFFICIENTNET-B0 · DUAL-HEAD GBDT · PYTORCH LSTM · SHAP · NETWORKX GRAPHRAG</text>
+</svg>
